@@ -12,7 +12,7 @@ st.caption("Interactive analytics, delivery-time prediction and data-driven insi
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("data/food_delivery.csv", parse_dates=["order_date"])
+    return pd.read_csv("food_delivery.csv", parse_dates=["order_date"])
 
 df = load_data()
 st.sidebar.header("Filters")
@@ -77,7 +77,7 @@ st.info(f"{best_city} currently leads revenue in the selected data. {best_cuisin
 
 with st.expander("View filtered data"):
     st.dataframe(data, use_container_width=True)
-st.caption("Portfolio demo dataset. Replace data/food_delivery.csv with a real, appropriately licensed dataset before making real-world claims.")
+st.caption("Portfolio demo dataset. Replace food_delivery.csv with a real, appropriately licensed dataset before making real-world claims.")
 # AI Data Assistant
 st.divider()
 
